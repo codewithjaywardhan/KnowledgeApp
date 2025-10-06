@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Circle (vintage cream) -->
+    <path
+        android:fillColor="#F5E6CA"
+        android:pathData="M54,0a54,54 0 1,0 0,108a54,54 0 1,0 0,-108z" />
+
+    <!-- Globe (dark brown) -->
+    <path
+        android:fillColor="#6B4F2C"
+        android:pathData="M54,22a32,32 0 1,0 0.01,0z" />
+
+    <!-- Globe Latitude Lines -->
+    <path
+        android:strokeColor="#D4B892"
+        android:strokeWidth="1"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M22,54h64 M54,22v64" />
+
+    <!-- Quill Feather -->
+    <path
+        android:fillColor="#7B5A3A"
+        android:pathData="M68,28c4,8 -6,34 -16,42 -3,2 -7,2 -9,0 5,-7 9,-14 13,-22 3,-7 6,-13 12,-20z" />
+
+    <!-- Scroll -->
+    <path
+        android:fillColor="#D4B892"
+        android:pathData="M32,70h44v10h-44z"
+        android:fillAlpha="0.9" />
+
+    <!-- Text “30” in bold block -->
+    <path
+        android:fillColor="#4B2F14"
+        android:pathData="M36,74h12v6h-12z M60,74h12v6h-12z" />
+</vector>

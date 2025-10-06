@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">30 Days Of Discoveries</string>
+
+    <string name="day1">Day 1</string>
+    <string name="title1">Gravity (Isaac Newton)</string>
+    <string name="description1">Newton’s universal law of gravitation showed that every mass attracts every other mass with a predictable force</string>
+
+
+    <string name="day2">Day 2</string>
+    <string name="title2">Heliocentrism (Nicolaus Copernicus)</string>
+    <string name="description2">Proposed that the Sun, not Earth, is at the center of the solar system.</string>
+
+
+    <string name="day3">Day 3</string>
+    <string name="title3">Laws of Motion (Isaac Newton)</string>
+    <string name="description3">Defined how forces act on objects through inertia, acceleration, and equal-opposite reactions.</string>
+
+
+    <string name="day4">Day 4</string>
+    <string name="title4">Nuclear Chain Reaction (J. Robert Oppenheimer)</string>
+    <string name="description4">Harnessed nuclear fission for energy and weapons.</string>
+
+    <string name="day5">Day 5</string>
+    <string name="title5">Alternating Current (Nikola Tesla)</string>
+    <string name="description5">Developed AC electricity system for efficient long-distance power transmission.</string>
+
+    <string name="day6">Day 6</string>
+    <string name="title6">Germ Theory (Louis Pasteur , Robert Koch)</string>
+    <string name="description6">Proved that microorganisms cause diseases.</string>
+
+    <string name="day7">Day 7</string>
+    <string name="title7">Theory of Evolution (Charles Darwin)</string>
+    <string name="description7">Explained how species adapt and evolve through natural selection.</string>
+
+    <string name="day8">Day 8</string>
+    <string name="title8">Relativity (Albert Einstein)</string>
+    <string name="description8">Theory of special and general relativity redefined space, time, and gravity.</string>
+
+    <string name="day9">Day 9</string>
+    <string name="title9">Radioactivity (Henri Becquerel, Marie , Pierre Curie</string>
+    <string name="description9">Discovered spontaneous emission of energy from unstable atoms.</string>
+
+    <string name="day10">Day 10</string>
+    <string name="title10">DNA Double Helix (James Watson, Francis Crick, Rosalind Franklin)</string>
+    <string name="description10">Revealed the double-helix structure of DNA.</string>
+
+    <string name="day11">Day 11</string>
+    <string name="title11">Periodic Table (Dmitri Mendeleev)</string>
+    <string name="description11">Organized chemical elements by atomic properties.</string>
+
+    <string name="day12">Day 12</string>
+    <string name="title12">Penicillin (Alexander Fleming)</string>
+    <string name="description12">First true antibiotic discovered accidentally from mold.</string>
+
+    <string name="day13">Day 13</string>
+    <string name="title13">Vaccination (Edward Jenner)</string>
+    <string name="description13">Created the first vaccine against smallpox.</string>
+
+    <string name="day14">Day 14</string>
+    <string name="title14">Electromagnetism (Michael Faraday , James Clerk Maxwell)</string>
+    <string name="description14">Unified electricity and magnetism into one theory.</string>
+
+    <string name="day15">Day 15</string>
+    <string name="title15">Atomic Structure (J.J. Thomson, Ernest Rutherford, Niels Bohr)</string>
+    <string name="description15">Models describing electrons, protons, and atomic nuclei.</string>
+
+    <string name="day16">Day 16</string>
+    <string name="title16">Quantum Mechanics (Max Planck, Werner Heisenberg, Erwin Schrödinger)</string>
+    <string name="description16">Described particle-wave duality and probabilistic behavior of matter.</string>
+
+    <string name="day17">Day 17</string>
+    <string name="title17">Insulin (Frederick Banting , Charles Best</string>
+    <string name="description17">Isolated insulin, enabling treatment of diabetes.</string>
+
+    <string name="day18">Day 18</string>
+    <string name="title18">Wireless Transmission (Nikola Tesla)</string>
+    <string name="description18">Pioneered wireless energy transfer and radio communication concepts.</string>
+
+    <string name="day19">Day 19</string>
+    <string name="title19">Telephone (Alexander Graham Bell)</string>
+    <string name="description19">First practical device to transmit voice electronically.</string>
+
+    <string name="day20">Day 20</string>
+    <string name="title20">Internet (Vinton Cerf, Robert Kahn, Tim Berners-Lee)</string>
+    <string name="description20">Connected the world through digital communication.</string>
+
+    <string name="day21">Day 21</string>
+    <string name="title21">Artificial Intelligence (Alan Turing, John McCarthy, modern AI scientists)</string>
+    <string name="description21">Machines simulating human intelligence.</string>
+
+    <string name="expand_button_content_description">See more or less information about a discovery.</string>
+
+
+
+
+</resources>
